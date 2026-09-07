@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://www.ymid.me/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-ymid.me-8B0000?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/ymidortega/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Ymid%20Ortega-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:hola@ymid.me"><img src="https://img.shields.io/badge/Email-hola%40ymid.me-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:hola@ymid.me"><img src="https://img.shields.io/badge/Email-hola%40ymid.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=YmidOrtega&style=for-the-badge&color=10b981" alt="views"/>
 </p>
 
