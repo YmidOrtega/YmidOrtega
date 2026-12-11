@@ -46,7 +46,7 @@
     <td width="50%" valign="top">
       <h3 align="center">📈 TitaniumBOE-Sim</h3>
       <p align="justify">
-        El protocolo binario de órdenes BOE de Cboe, byte a byte (especificación v2.11.90), sobre un matching engine con prioridad precio-tiempo, bots de trading, una REST API y un feed WebSocket — en un solo JAR. Cada sesión TCP corre en su propio virtual thread de Java 21: 500 sesiones concurrentes y un P99 de 2,5–4,1 ms en el ack de órdenes, medido.
+        El protocolo binario de órdenes de Cboe, byte a byte: BOEv3 (especificación v1.1.30) como protocolo principal y BOEv2 (v2.11.90) congelado en su propio puerto, sobre un mismo matching engine con prioridad precio-tiempo, bots de trading, una REST API y un feed WebSocket — en un solo JAR. Cada sesión TCP corre en su propio virtual thread de Java 21: 500 sesiones concurrentes y un P99 de 2,5–4,1 ms en el ack de órdenes, medido.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
