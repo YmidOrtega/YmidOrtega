@@ -46,7 +46,7 @@
     <td width="50%" valign="top">
       <h3 align="center">📈 TitaniumBOE-Sim</h3>
       <p align="justify">
-        Cboe's BOE binary order-entry protocol, byte for byte (spec v2.11.90), behind a price-time matching engine, trading bots, a REST API and a WebSocket feed — one JAR. Each TCP session runs on its own Java 21 virtual thread: 500 concurrent sessions and an order-ack P99 of 2.5–4.1 ms, measured.
+        Cboe's binary order-entry protocol, byte for byte: BOEv3 (spec v1.1.30) as the main protocol and BOEv2 (v2.11.90) frozen on its own port, behind one price-time matching engine, trading bots, a REST API and a WebSocket feed — one JAR. Each TCP session runs on its own Java 21 virtual thread: 500 concurrent sessions and an order-ack P99 of 2.5–4.1 ms, measured.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
