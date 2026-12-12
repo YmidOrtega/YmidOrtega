@@ -44,7 +44,7 @@
   <tr>
     <!-- PROYECTO 1: TitaniumBOE-Sim -->
     <td width="50%" valign="top">
-      <h3 align="center">📈 TitaniumBOE-Sim</h3>
+      <h3 align="center">TitaniumBOE-Sim</h3>
       <p align="justify">
         El protocolo binario de órdenes de Cboe, byte a byte: BOEv3 (especificación v1.1.30) como protocolo principal y BOEv2 (v2.11.90) congelado en su propio puerto, sobre un mismo matching engine con prioridad precio-tiempo, bots de trading, una REST API y un feed WebSocket — en un solo JAR. Cada sesión TCP corre en su propio virtual thread de Java 21: 500 sesiones concurrentes y un P99 de 2,5–4,1 ms en el ack de órdenes, medido.
       </p>
@@ -55,12 +55,12 @@
         <img src="https://img.shields.io/badge/RocksDB-FF6C37?style=flat-square"/>
       </p>
       <div align="center">
-        <a href="https://github.com/YmidOrtega/TitaniumBOE-Sim"><b>📂 Ver repositorio »</b></a>
+        <a href="https://github.com/YmidOrtega/TitaniumBOE-Sim"><b>Ver repositorio »</b></a>
       </div>
     </td>
     <!-- PROYECTO 2: Clínica -->
     <td width="50%" valign="top">
-      <h3 align="center">🏥 Clínica — Gestión para una IPS</h3>
+      <h3 align="center">Clínica — Gestión para una IPS</h3>
       <p align="justify">
         Plataforma de microservicios para una IPS colombiana — pacientes, historia clínica, contratación, admisiones y facturación electrónica DIAN con RIPS, más un asistente con IA local que revisa las facturas emitidas. Los eventos viajan por Kafka con outbox de Debezium, y los tokens ES256 se firman en OpenBao y se intercambian por servicio, sin compartir secretos.
       </p>
@@ -71,14 +71,14 @@
         <img src="https://img.shields.io/badge/OpenBao-000000?style=flat-square"/>
       </p>
       <div align="center">
-        <a href="https://github.com/YmidOrtega/Clinica"><b>📂 Ver repositorio »</b></a>
+        <a href="https://github.com/YmidOrtega/Clinica"><b>Ver repositorio »</b></a>
       </div>
     </td>
   </tr>
   <tr>
     <!-- PROYECTO 3: Rutea -->
     <td width="50%" valign="top">
-      <h3 align="center">🚛 Rutea — Rutas de recolección</h3>
+      <h3 align="center">Rutea — Rutas de recolección</h3>
       <p align="justify">
         Planifica microrrutas de recolección de residuos para Bogotá (piloto: Suba) sobre un solver CVRP propio, un ALNS escrito en Java 21. En las 43 instancias X de CVRPLIB de hasta 297 clientes, con 60 s cada una, queda en promedio a 0,35 % de las mejores soluciones conocidas; Timefold, en la misma máquina y con el mismo tiempo, queda a 2,01 %.
       </p>
@@ -89,12 +89,12 @@
         <img src="https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white"/>
       </p>
       <div align="center">
-        <a href="https://github.com/YmidOrtega/Rutea"><b>📂 Ver repositorio »</b></a>
+        <a href="https://github.com/YmidOrtega/Rutea"><b>Ver repositorio »</b></a>
       </div>
     </td>
     <!-- PROYECTO 4: Janus -->
     <td width="50%" valign="top">
-      <h3 align="center">📱 Janus — Wake-on-LAN Controller</h3>
+      <h3 align="center">Janus — Wake-on-LAN Controller</h3>
       <p align="justify">
         App Android nativa para despertar y apagar equipos en la red — Magic Packet (WOL), apagado remoto por SSH y monitoreo con ping ICMP en segundo plano. Se integra con el sistema mediante Quick Settings Tiles, widget de inicio y notificaciones push de cambio de estado.
       </p>
@@ -105,11 +105,22 @@
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
       </p>
       <div align="center">
-        <a href="https://github.com/YmidOrtega/Janus"><b>📂 Ver repositorio »</b></a>
+        <a href="https://github.com/YmidOrtega/Janus"><b>Ver repositorio »</b></a>
       </div>
     </td>
   </tr>
 </table>
+
+<p>
+  Hechos mientras aprendía: <a href="https://github.com/YmidOrtega/Java-21-OCP-Real-World-Developer-Guide">notas para el OCP de Java 21</a> (capítulos 1–13, 313 preguntas de repaso) ·
+  <a href="https://github.com/YmidOrtega/LeetVault-Fire">LeetVault-Fire</a> (76 problemas de LeetCode en Java) ·
+  <a href="https://github.com/YmidOrtega/Arkanoid-in-JavaScript">Arkanoid in JavaScript</a> ·
+  <a href="https://github.com/YmidOrtega/Text-Encryptor">Text Encryptor</a> ·
+  <a href="https://github.com/YmidOrtega/Currency-Converter">Currency Converter</a> ·
+  <a href="https://github.com/YmidOrtega/BiblioFinder">BiblioFinder</a>
+</p>
+
+<sub>Cada README cierra con una placa de fabricante grabada con algo que el proyecto produce de verdad: los últimos bytes de una sesión BOEv3, un magic packet, el CUFE de una factura, la mejor solución conocida de una instancia CVRP. <a href="https://github.com/YmidOrtega/YmidOrtega/blob/main/plate/plate.py"><code>plate/plate.py</code></a> las dibuja.</sub>
 
 ---
 
