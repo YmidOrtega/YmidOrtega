@@ -120,7 +120,7 @@
   <a href="https://github.com/YmidOrtega/BiblioFinder">BiblioFinder</a>
 </p>
 
-<sub>Every README closes with a maker's plate engraved with something the project really produces: the last bytes of a BOEv3 session, a magic packet, the CUFE of an invoice, the best-known solution of a CVRP instance. <a href="https://github.com/YmidOrtega/YmidOrtega/blob/main/plate/plate.py"><code>plate/plate.py</code></a> draws them.</sub>
+<sub>Every README closes with my seal, a black hole computed from the equation of light, ringed by something the project really produces: the last bytes of a BOEv3 session, a magic packet, the CUFE of an invoice, the best-known solution of a CVRP instance. <a href="https://github.com/YmidOrtega/YmidOrtega/blob/main/seal/seal.py"><code>seal/seal.py</code></a> draws it.</sub>
 
 ---
 

@@ -1,0 +1,11 @@
+{
+ "name": "CURRENCY CONVERTER",
+ "spec": "JAVA  ·  HTTPCLIENT  ·  GSON  ·  2024",
+ "serial": "SERIAL  ·  45 CHARACTERS  ·  US DOLLARS TO COLOMBIAN PESOS",
+ "lines": [
+  "GET  v6.exchangerate-api.com/v6/<key>/pair/USD/COP"
+ ],
+ "ring": {
+  "text": "v6.exchangerate-api.com/v6/<key>/pair/USD/COP"
+ }
+}

@@ -120,7 +120,7 @@
   <a href="https://github.com/YmidOrtega/BiblioFinder">BiblioFinder</a>
 </p>
 
-<sub>Cada README cierra con una placa de fabricante grabada con algo que el proyecto produce de verdad: los últimos bytes de una sesión BOEv3, un magic packet, el CUFE de una factura, la mejor solución conocida de una instancia CVRP. <a href="https://github.com/YmidOrtega/YmidOrtega/blob/main/plate/plate.py"><code>plate/plate.py</code></a> las dibuja.</sub>
+<sub>Cada README cierra con mi sello, un agujero negro calculado con la ecuación de la luz, rodeado por algo que el proyecto produce de verdad: los últimos bytes de una sesión BOEv3, un magic packet, el CUFE de una factura, la mejor solución conocida de una instancia CVRP. <a href="https://github.com/YmidOrtega/YmidOrtega/blob/main/seal/seal.py"><code>seal/seal.py</code></a> lo dibuja.</sub>
 
 ---
 
