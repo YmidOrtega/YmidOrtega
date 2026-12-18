@@ -1,0 +1,11 @@
+{
+ "name": "BIBLIOFINDER",
+ "spec": "JAVA 22  ·  SPRING BOOT 3.3  ·  POSTGRESQL  ·  2024",
+ "serial": "SERIAL  ·  46 CHARACTERS  ·  A SEARCH FOR DON QUIJOTE",
+ "lines": [
+  "GET  https://gutendex.com/books/?search=don+quijote"
+ ],
+ "ring": {
+  "text": "https://gutendex.com/books/?search=don+quijote"
+ }
+}
