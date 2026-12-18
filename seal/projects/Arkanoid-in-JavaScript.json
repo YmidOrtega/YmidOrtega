@@ -1,0 +1,25 @@
+{
+ "name": "ARKANOID",
+ "spec": "HTML5 CANVAS  ·  PLAIN JAVASCRIPT  ·  NO DEPENDENCIES  ·  2024",
+ "serial": "SERIAL  ·  6 × 13 = 78 BRICKS, A LONG TICK PER COLUMN",
+ "lines": [
+  "bounce = hit point × 60°  ·  |v| = 2.12 px/frame"
+ ],
+ "ring": {
+  "groups": [
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6
+  ]
+ }
+}
